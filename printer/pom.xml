@@ -19,6 +19,7 @@
         <quarkus.version>4.0.1</quarkus.version>
         <surefire.version>3.6.1</surefire.version>
         <lombok.version>1.18.48</lombok.version>
+        <surefire.version>3.7.0</surefire.version>
     </properties>
 
     <dependencyManagement>
