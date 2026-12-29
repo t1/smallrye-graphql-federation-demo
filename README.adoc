@@ -8,7 +8,7 @@ This is a little demo project to show the GraphQL Federation backend support in 
 * `price` GraphQL backend `war`: extends the product by a price.
 * `order` GraphQL backend `war`: uses products for the order items.
 * `gateway` GraphQL Federation server: combines the three backends (subgraphs) into One API (supergraph).
-* `printer` Quarkus GraphQL CLI client: calls the gateway to print an order with all details.
+* `printer` Quarkus GraphQL CLI client Application: calls the gateway to print an order with all details.
 
 == Test & Run
 
